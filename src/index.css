@@ -1,0 +1,196 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f8f5;
+    color: #072019;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .dark body {
+    background-color: #041913;
+    color: #e6f4ee;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-forest-gradient {
+  background-image: linear-gradient(165deg, #042119 0%, #063529 52%, #0c5438 100%);
+}
+
+.dark .bg-forest-gradient {
+  background-image: linear-gradient(165deg, #02140f 0%, #04241b 52%, #083d29 100%);
+}
+
+/* Clean dark-forest-green surface adaptation across cards, tables, modals, inputs, and text */
+.dark .bg-\[\#F4F8F5\] {
+  background-color: #041913;
+}
+
+.dark .bg-white {
+  background-color: #08261d;
+}
+
+.dark .bg-white\/95 {
+  background-color: rgba(8, 38, 29, 0.95);
+}
+
+.dark .bg-slate-50,
+.dark .bg-emerald-50\/40,
+.dark .bg-emerald-50\/50,
+.dark .bg-emerald-50\/60 {
+  background-color: #0c3126;
+}
+
+.dark .bg-slate-100,
+.dark .bg-emerald-950\/10 {
+  background-color: rgba(16, 185, 129, 0.14);
+}
+
+.dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.16);
+}
+
+.dark .text-\[\#072019\],
+.dark .text-slate-900,
+.dark .text-slate-800 {
+  color: #e6f4ee;
+}
+
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: #b4d2c5;
+}
+
+.dark .text-slate-500,
+.dark .text-emerald-950\/70 {
+  color: #84ae9e;
+}
+
+.dark .text-emerald-800,
+.dark .text-emerald-800\/70 {
+  color: #6ee7b7;
+}
+
+.dark .text-emerald-700 {
+  color: #34d399;
+}
+
+.dark .border-slate-200,
+.dark .border-slate-300,
+.dark .border-slate-100,
+.dark .border-emerald-950\/10,
+.dark .border-emerald-950\/15,
+.dark .border-emerald-900\/10,
+.dark .border-emerald-900\/15,
+.dark .border-emerald-100,
+.dark .border-emerald-200,
+.dark .border-emerald-200\/80 {
+  border-color: rgba(110, 231, 183, 0.18);
+}
+
+.dark .divide-slate-200 > :not(:first-child),
+.dark .divide-slate-100 > :not(:first-child) {
+  border-color: rgba(110, 231, 183, 0.14);
+}
+
+.dark input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+.dark select,
+.dark textarea {
+  background-color: #051e16;
+  color: #ecf8f2;
+  border-color: rgba(110, 231, 183, 0.22);
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #6b9685;
+}
+
+.dark .hover\:bg-slate-50:hover,
+.dark .hover\:bg-emerald-50\/40:hover,
+.dark .hover\:bg-emerald-50:hover {
+  background-color: #103b2e;
+}
+
+.dark .hover\:bg-slate-100:hover {
+  background-color: #15493a;
+}
+
+.dark .hover\:text-\[\#072019\]:hover {
+  color: #ffffff;
+}
+
+.dark .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.14);
+}
+
+.dark .text-amber-950,
+.dark .text-amber-900 {
+  color: #fde68a;
+}
+
+.dark .border-amber-200,
+.dark .border-amber-300 {
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.dark .bg-red-50 {
+  background-color: rgba(239, 68, 68, 0.14);
+}
+
+.dark .text-red-900,
+.dark .text-red-800,
+.dark .text-red-700 {
+  color: #fca5a5;
+}
+
+.dark .border-red-200 {
+  border-color: rgba(248, 113, 113, 0.32);
+}
+
+/* Keep active segmented tabs crisp and obvious in dark mode */
+.dark [role="tab"][aria-selected="true"] {
+  background-color: #115e46;
+  color: #ffffff;
+  border: 1px solid rgba(110, 231, 183, 0.42);
+}
+
+.dark [role="tab"][aria-selected="false"] {
+  background-color: transparent;
+  border: 1px solid transparent;
+}
+
+/* Intentional light-mode swatch inside Settings */
+.light-theme-preview,
+.dark .light-theme-preview {
+  background-color: #f4f8f5 !important;
+}
+
+.light-theme-preview-label,
+.dark .light-theme-preview-label {
+  color: #072019 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

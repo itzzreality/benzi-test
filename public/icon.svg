@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#062B22"/>
+  <defs>
+    <mask id="flask-cutout">
+      <rect width="512" height="512" fill="#FFFFFF"/>
+      <g transform="rotate(24 228 310)">
+        <rect x="200" y="152" width="56" height="106" rx="14" fill="#000000"/>
+        <circle cx="228" cy="306" r="96" fill="#000000"/>
+      </g>
+      <circle cx="178" cy="340" r="14" fill="#FFFFFF"/>
+      <circle cx="228" cy="382" r="7" fill="#FFFFFF"/>
+    </mask>
+  </defs>
+  <path
+    d="M112 104C112 88.5 124.5 76 140 76H298C358 76 402 114 402 168C402 204 382 232 348 244C388 256 414 290 414 334C414 394 366 436 298 436H140C124.5 436 112 423.5 112 408V104Z"
+    fill="#9AC316"
+    mask="url(#flask-cutout)"
+  />
+  <path
+    d="M150 282C176 296 206 312 246 322C264 326 284 326 300 322C296 364 264 392 222 392C178 392 146 360 146 316C146 304 147 292 150 282Z"
+    fill="#9AC316"
+  />
+  <circle cx="192" cy="336" r="15" fill="#062B22"/>
+  <circle cx="238" cy="378" r="8" fill="#062B22"/>
+</svg>
